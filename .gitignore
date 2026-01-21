@@ -1,0 +1,70 @@
+# This file is used by Git to ignore files that shouldn't be committed
+
+# Unity generated files
+/Library/
+/Temp/
+/Builds/
+/Build/
+*.csproj
+*.unityproj
+*.sln
+
+# Visual Studio cache directory
+.vs/
+
+# Visual Studio Code
+.vscode/
+*.code-workspace
+
+# Rider
+.idea/
+*.sln.iml
+*.rider.*
+
+# Mac OS X metadata
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# JetBrains
+*.swp
+*.swo
+*~
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# User-specific files
+UserSettings/
+UpgradeLog*.htm
+
+# Build results
+/bin/
+/obj/
+/x64/
+/x86/
+
+# Generated files
+*.log
+*.pidb
+*.pidb.meta
+
+# Asset store
+/Assets/AssetStoreTools*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.python-version
+
+# Node/npm
+node_modules/
+npm-debug.log
+
+# Editor lock files
+*.lock
+*.backup
+*.tmp
